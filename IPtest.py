@@ -89,6 +89,7 @@ CONFIG = {
     "domains": [
         'lax.xxxxxxxx.nyc.mn',
         'nrt.xxxxxxxx.nyc.mn',
+        'sin.xxxxxxxx.nyc.mn',
         'fra.xxxxxxxx.nyc.mn',
         'saas.sin.fan',
         'cloudflare-ip.mofashi.ltd',
